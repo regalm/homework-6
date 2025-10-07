@@ -1,0 +1,19 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body a img {
+    padding-right: 345px;
+    padding-top: 300px;
+    padding-left: 48px;
+}
+body a img {
+    clear: right;
+    float: left;
+}
+h {
+	color: #FFFFFF;
+}
+h1 {
+    color: #FFFFFF;
+    text-shadow: 0px 0px 5px;
+}
